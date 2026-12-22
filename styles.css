@@ -401,6 +401,47 @@
   footer a{color:#fff; transition:color 0.2s ease;}
   footer a:hover{color:var(--accent); text-decoration:underline;}
 
+  .news-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  
+  .news-item {
+    display: grid;
+    align-items: center;
+    padding: 16px 18px;
+    background: #fff;
+    border: 1px solid #d7e5dc;
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+  }
+  
+  .news-content {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .news-content time {
+    flex: 0 0 140px;
+    color: var(--green-mid);
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  
+  .news-content p {
+    margin: 0;
+  }
+  
+  .news-gif {
+    width: 40px;
+    height: 40px;
+    margin-left: 6px;
+    object-fit: contain;
+    vertical-align: middle;
+  }
+  
   /* Forms */
   .intro{color:var(--muted); margin-bottom:18px;}
   .note-box{
