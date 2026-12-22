@@ -563,12 +563,14 @@
   /* Speakers */
   .speaker-card{text-align:center;}
   .speaker-photo{
+    display:block;
     width:96px;
     height:96px;
     border-radius:50%;
     margin:0 auto 14px;
     background:var(--green-light);
     border:3px solid var(--accent);
+    object-fit:cover;
   }
   .speaker-affil{color:var(--green-mid); font-weight:600; margin:4px 0;}
   .speaker-talk{color:var(--muted); font-size:0.9rem; font-style:italic;}
