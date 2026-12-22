@@ -434,6 +434,11 @@
   .news-content p {
     margin: 0;
   }
+
+  .news-content p .news-gif {
+    display: inline-block;
+    vertical-align: text-bottom;
+  }
   
   .news-gif {
     width: 40px;
