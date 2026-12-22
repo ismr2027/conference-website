@@ -410,6 +410,7 @@
   .news-item {
     display: grid;
     align-items: center;
+    gap: 12px;
     padding: 16px 18px;
     background: #fff;
     border: 1px solid #d7e5dc;
@@ -602,11 +603,17 @@
   }
 
   /* Speakers */
-  .speaker-card{text-align:center;}
+  .speaker-row{justify-content:center;}
+  .speaker-card{
+    flex:0 1 420px;
+    max-width:420px;
+    text-align:center;
+    text-decoration:none;
+  }
   .speaker-photo{
     display:block;
-    width:96px;
-    height:96px;
+    width:160px;
+    height:160px;
     border-radius:50%;
     margin:0 auto 14px;
     background:var(--green-light);
